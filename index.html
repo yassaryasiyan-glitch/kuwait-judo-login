@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الاتحاد الكويتي للجودو | نظام تسجيل الأندية 2026/2027</title>
+  <link rel="icon" type="image/png" href="assets/kjf-crest.png" />
+  <meta name="description" content="البوابة الرسمية لتسجيل الأندية الرياضية لدى الاتحاد الكويتي للجودو للموسم الرياضي 2026/2027." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Top Federation Header -->
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <a href="#top" class="brand" aria-label="الاتحاد الكويتي للجودو">
+          <img
+            src="assets/kjf-crest.png"
+            alt="شعار الاتحاد الكويتي للجودو"
+            class="brand-crest"
+            width="48"
+            height="48"
+          />
+          <div class="brand-text">
+            <span class="brand-name" data-i18n="fedName">الاتحاد الكويتي للجودو</span>
+            <span class="brand-sub" data-i18n="fedSub">عضو الاتحاد العربي · الآسيوي · الدولي</span>
+          </div>
+        </a>
+
+        <div class="lang-switch" role="group" aria-label="تبديل اللغة">
+          <button
+            type="button"
+            class="lang-btn is-active"
+            id="langArBtn"
+            data-lang="ar"
+            aria-pressed="true"
+          >
+            عربي
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            id="langEnBtn"
+            data-lang="en"
+            aria-pressed="false"
+          >
+            EN
+          </button>
+        </div>
+      </div>
+      <div class="header-accent" aria-hidden="true"></div>
+    </header>
+
+    <!-- Main Centered Login Flow -->
+    <main class="main-content" id="top">
+      <div class="login-layout">
+        <!-- Hero Emblem Block -->
+        <section class="hero-block" aria-labelledby="systemTitle">
+          <div class="judo-emblem">
+            <span class="judo-wordmark" aria-hidden="true">JUDO</span>
+            <img
+              src="assets/judo-belt.png"
+              alt="حزام الجودو الأسود"
+              class="judo-belt-img"
+              width="210"
+              height="128"
+            />
+          </div>
+          <h1 class="system-title" id="systemTitle" data-i18n="systemTitle">نظام تسجيل الأندية</h1>
+          <p class="season-label" data-i18n="seasonLabel">للموسم الرياضي 2026 / 2027</p>
+        </section>
+
+        <!-- Auth Card -->
+        <section class="auth-card" aria-labelledby="loginHeading">
+          <div class="card-top-rule" aria-hidden="true"></div>
+
+          <!-- Login View -->
+          <div id="loginView">
+            <div class="card-header">
+              <p class="welcome-line" data-i18n="welcome">مرحباً بك في البوابة الرسمية</p>
+              <h2 class="card-title" id="loginHeading" data-i18n="loginTitle">تسجيل الدخول</h2>
+            </div>
+
+            <div class="status-banner" id="loginAlert" role="alert" aria-live="polite" hidden></div>
+
+            <form id="loginForm" class="auth-form" novalidate>
+              <div class="field-group">
+                <label for="username" class="field-label">
+                  <span data-i18n="usernameLabel">اسم المستخدم</span>
+                  <span class="req-mark" aria-hidden="true">*</span>
+                </label>
+                <div class="input-wrap">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="8" r="4"></circle>
+                      <path d="M5 20a7 7 0 0 1 14 0"></path>
+                    </svg>
+                  </span>
+                  <input
+                    id="username"
+                    name="username"
+                    type="text"
+                    class="text-input"
+                    autocomplete="username"
+                    inputmode="text"
+                    placeholder="judo2027"
+                    data-i18n-placeholder="usernamePlaceholder"
+                    required
+                  />
+                </div>
+                <p class="field-error" id="usernameError" hidden></p>
+              </div>
+
+              <div class="field-group">
+                <label for="password" class="field-label">
+                  <span data-i18n="passwordLabel">كلمة المرور</span>
+                  <span class="req-mark" aria-hidden="true">*</span>
+                </label>
+                <div class="input-wrap has-trailing">
+                  <span class="input-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="4" y="11" width="16" height="10" rx="2.5"></rect>
+                      <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                    </svg>
+                  </span>
+                  <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    class="text-input"
+                    autocomplete="current-password"
+                    placeholder="••••••••"
+                    required
+                  />
+                  <button
+                    type="button"
+                    id="togglePassword"
+                    class="toggle-visibility"
+                    aria-label="إظهار كلمة المرور"
+                    aria-pressed="false"
+                  >
+                    <svg class="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"></path>
+                      <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" hidden>
+                      <path d="M10.7 5.1A10.7 10.7 0 0 1 12 5c6.4 0 10 7 10 7a18.2 18.2 0 0 1-3.2 4.2"></path>
+                      <path d="M6.6 6.6A18.3 18.3 0 0 0 2 12s3.6 7 10 7a10.4 10.4 0 0 0 5.4-1.6"></path>
+                      <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"></path>
+                      <path d="M3 3l18 18"></path>
+                    </svg>
+                  </button>
+                </div>
+                <p class="field-error" id="passwordError" hidden></p>
+              </div>
+
+              <button type="submit" id="submitBtn" class="submit-btn">
+                <span class="btn-spinner" aria-hidden="true" hidden></span>
+                <span class="btn-text" data-i18n="submitBtn">تسجيل الدخول</span>
+              </button>
+            </form>
+
+            <div class="card-links">
+              <button type="button" id="openRecoveryBtn" class="text-link" data-i18n="forgotLink">
+                نسيت كلمة المرور؟ الاستعادة برمز الاسترداد
+              </button>
+            </div>
+          </div>
+
+          <!-- Success Preview View -->
+          <div id="successView" class="success-view" hidden>
+            <div class="success-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5"></path>
+              </svg>
+            </div>
+            <h2 class="card-title" data-i18n="successTitle">تم تسجيل الدخول بنجاح</h2>
+            <p class="success-desc" id="successDesc"></p>
+            <p class="demo-note" data-i18n="demoNote">معاينة تفاعلية للواجهة — يمكن ربط النموذج مباشرة بواجهة البرمجة الخاصة بكم.</p>
+            <button type="button" id="backToLoginBtn" class="secondary-btn" data-i18n="backToLogin">
+              العودة إلى صفحة الدخول
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Balanced Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <div class="clock-chip" aria-live="off">
+          <svg class="clock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 2"></path>
+          </svg>
+          <span id="kuwaitClock" class="clock-text">--</span>
+          <span class="clock-tz" data-i18n="kuwaitTz">بتوقيت الكويت</span>
+        </div>
+
+        <p class="credit-line">
+          <span data-i18n="devBy">تصميم وتطوير:</span>
+          <strong class="credit-name">Shehata Farouk</strong>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Password Recovery Modal -->
+  <div class="modal-backdrop" id="recoveryModal" role="dialog" aria-modal="true" aria-labelledby="recoveryTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="recoveryTitle" class="modal-title" data-i18n="recoveryTitle">استعادة كلمة المرور</h3>
+        <button type="button" id="closeRecoveryBtn" class="icon-close" aria-label="إغلاق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <p class="modal-desc" data-i18n="recoveryDesc">
+        أدخل اسم المستخدم ورمز الاسترداد المسلّم لإدارة النادي لإعادة تعيين كلمة المرور.
+      </p>
+
+      <div class="status-banner" id="recoveryAlert" role="alert" aria-live="polite" hidden></div>
+
+      <form id="recoveryForm" class="auth-form" novalidate>
+        <div class="field-group">
+          <label for="recUsername" class="field-label" data-i18n="usernameLabel">اسم المستخدم</label>
+          <div class="input-wrap">
+            <span class="input-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4"></circle>
+                <path d="M5 20a7 7 0 0 1 14 0"></path>
+              </svg>
+            </span>
+            <input id="recUsername" type="text" class="text-input" placeholder="judo2027" required />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="recCode" class="field-label" data-i18n="recoveryCodeLabel">رمز الاسترداد</label>
+          <div class="input-wrap">
+            <span class="input-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+              </svg>
+            </span>
+            <input id="recCode" type="text" class="text-input mono-input" placeholder="KJF-XXXX-XXXX" required />
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" id="cancelRecoveryBtn" class="secondary-btn" data-i18n="cancel">إلغاء</button>
+          <button type="submit" class="submit-btn" id="recoverySubmitBtn">
+            <span data-i18n="verifyCode">تحقق من الرمز</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
